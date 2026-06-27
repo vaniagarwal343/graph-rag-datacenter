@@ -1,0 +1,389 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "id": "MSB-1"
+    },
+    {
+      "id": "TX-1"
+    },
+    {
+      "id": "UPS-A"
+    },
+    {
+      "id": "PDU-1"
+    },
+    {
+      "id": "R1"
+    },
+    {
+      "id": "R2"
+    },
+    {
+      "id": "R3"
+    },
+    {
+      "id": "R4"
+    },
+    {
+      "id": "R5"
+    },
+    {
+      "id": "R6"
+    },
+    {
+      "id": "R7"
+    },
+    {
+      "id": "R8"
+    },
+    {
+      "id": "R9"
+    },
+    {
+      "id": "TX-2"
+    },
+    {
+      "id": "UPS-B"
+    },
+    {
+      "id": "PDU-2"
+    },
+    {
+      "id": "R10"
+    },
+    {
+      "id": "R11"
+    },
+    {
+      "id": "R12"
+    },
+    {
+      "id": "R13"
+    },
+    {
+      "id": "R14"
+    },
+    {
+      "id": "MDB-1"
+    },
+    {
+      "id": "Chiller-1"
+    },
+    {
+      "id": "Breaker-3"
+    },
+    {
+      "id": "Chiller-2"
+    },
+    {
+      "id": "Breaker-7"
+    },
+    {
+      "id": "CRAH-1"
+    },
+    {
+      "id": "CRAH-2"
+    },
+    {
+      "id": "CRAH-3"
+    },
+    {
+      "id": "CRAH-4"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "feeds",
+      "source": "MSB-1",
+      "target": "TX-1"
+    },
+    {
+      "relation": "feeds",
+      "source": "MSB-1",
+      "target": "TX-2"
+    },
+    {
+      "relation": "feeds",
+      "source": "MSB-1",
+      "target": "MDB-1"
+    },
+    {
+      "relation": "feeds",
+      "source": "TX-1",
+      "target": "UPS-A"
+    },
+    {
+      "relation": "feeds",
+      "source": "UPS-A",
+      "target": "PDU-1"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-1",
+      "target": "R1"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-1",
+      "target": "R2"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-1",
+      "target": "R3"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-1",
+      "target": "R4"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-1",
+      "target": "R5"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-1",
+      "target": "R6"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-1",
+      "target": "R7"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-1",
+      "target": "R8"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-1",
+      "target": "R9"
+    },
+    {
+      "relation": "feeds",
+      "source": "TX-2",
+      "target": "UPS-B"
+    },
+    {
+      "relation": "feeds",
+      "source": "UPS-B",
+      "target": "PDU-2"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-2",
+      "target": "R10"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-2",
+      "target": "R11"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-2",
+      "target": "R12"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-2",
+      "target": "R13"
+    },
+    {
+      "relation": "feeds",
+      "source": "PDU-2",
+      "target": "R14"
+    },
+    {
+      "relation": "feeds",
+      "source": "MDB-1",
+      "target": "Chiller-1"
+    },
+    {
+      "relation": "feeds",
+      "source": "MDB-1",
+      "target": "Chiller-2"
+    },
+    {
+      "relation": "cools",
+      "source": "Chiller-1",
+      "target": "CRAH-1"
+    },
+    {
+      "relation": "cools",
+      "source": "Chiller-1",
+      "target": "CRAH-2"
+    },
+    {
+      "relation": "feeds",
+      "source": "Breaker-3",
+      "target": "Chiller-1"
+    },
+    {
+      "relation": "cools",
+      "source": "Chiller-2",
+      "target": "CRAH-3"
+    },
+    {
+      "relation": "cools",
+      "source": "Chiller-2",
+      "target": "CRAH-4"
+    },
+    {
+      "relation": "feeds",
+      "source": "Breaker-7",
+      "target": "Chiller-2"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-1",
+      "target": "R1"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-1",
+      "target": "R2"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-1",
+      "target": "R3"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-1",
+      "target": "R4"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-1",
+      "target": "R5"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-1",
+      "target": "R6"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-1",
+      "target": "R7"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-1",
+      "target": "R8"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-1",
+      "target": "R9"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-2",
+      "target": "R1"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-2",
+      "target": "R2"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-2",
+      "target": "R3"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-2",
+      "target": "R4"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-2",
+      "target": "R5"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-2",
+      "target": "R6"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-2",
+      "target": "R7"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-2",
+      "target": "R8"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-2",
+      "target": "R9"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-3",
+      "target": "R10"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-3",
+      "target": "R11"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-3",
+      "target": "R12"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-3",
+      "target": "R13"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-3",
+      "target": "R14"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-3",
+      "target": "CRAH-4"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-4",
+      "target": "R10"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-4",
+      "target": "R11"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-4",
+      "target": "R12"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-4",
+      "target": "R13"
+    },
+    {
+      "relation": "cools",
+      "source": "CRAH-4",
+      "target": "R14"
+    }
+  ]
+}

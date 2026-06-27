@@ -1,0 +1,16 @@
+The MERIDIAN-1 data hall houses fourteen IT racks, labeled R1 through R14, arranged in a hot-aisle / cold-aisle layout. Power and cooling are split into an A-side serving R1 through R9 and a B-side serving R10 through R14. A separate network room sits off the main hall and is cooled independently.
+Utility power enters the building at medium voltage and terminates at the main switchboard, MSB-1. MSB-1 is the service entrance and the main overcurrent-protection point for everything downstream, including both the IT power paths and the mechanical cooling loads.
+From MSB-1, power passes through transformer TX-1 to the uninterruptible power supply UPS-A, then to the floor unit PDU-1. PDU-1 feeds the rack PDUs in R1 through R9.
+A second path runs from MSB-1 through transformer TX-2 to UPS-B, then to PDU-2, which feeds the rack PDUs in R10 through R14. UPS-B passed its most recent quarterly battery test and is reporting nominal.
+The cooling plant draws its power from a mechanical distribution board, MDB-1, fed from MSB-1. Within MDB-1, Breaker-3 protects the feed to Chiller-1, and Breaker-7 protects the feed to Chiller-2.
+Chiller-1 provides chilled water through loop A to air handlers CRAH-1 and CRAH-2. Chiller-2 provides chilled water through loop B to air handlers CRAH-3 and CRAH-4.
+CRAH-1 and CRAH-2 cool racks R1 through R9 by delivering cold air to their cold aisle.
+CRAH-3 and CRAH-4 cool racks R10 through R14 by delivering cold air to their cold aisle.
+The network room is cooled by CRAC-5, a self-contained refrigerant-based unit with its own compressor. CRAC-5 does not draw from either chilled-water loop and operates independently of the chiller plant.
+As of the last audit, Chiller-1, loop A, CRAH-1, CRAH-2, UPS-A, and PDU-1 were all operating within nominal ranges. Racks R1 through R9 reported normal inlet temperatures.
+CRAH-2 has been running with reduced airflow due to a partially clogged intake filter. A filter replacement is scheduled. Inlet temperatures for R1 through R9 remain within tolerance; the reduced airflow has not yet caused an alarm.
+Incident log, 02:14. A protection event was recorded at MDB-1: Breaker-7 tripped. No operator action was logged at the time of the trip.
+Incident log, 02:16. Chiller-2 dropped offline and stopped reporting. Chilled-water loop B supply temperature began to rise shortly after.
+Incident log, 02:19. CRAH-3 and CRAH-4 flagged reduced cooling capacity. Both units remained powered and their fans continued running, but supply-air temperature climbed as loop B warmed.
+Incident log, 02:21. A high-temperature alarm fired on rack R13. Inlet temperatures across R10 through R14 were trending upward at the time of the alarm.
+Incident log, 02:25. Operators noted that R10 through R14 retained full IT power throughout the event; UPS-B and PDU-2 reported nominal the entire time. The temperature excursion was isolated to the B-side cold aisle.
